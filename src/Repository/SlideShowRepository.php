@@ -17,7 +17,7 @@ class SlideShowRepository extends ServiceEntityRepository
     }
 
 //    /**
-//     * @return Slide[] Returns an array of Slide objects
+//     * @return SlideShow[] Returns an array of SlideShow objects
 //     */
 //    public function findByExampleField($value): array
 //    {
@@ -31,7 +31,7 @@ class SlideShowRepository extends ServiceEntityRepository
 //        ;
 //    }
 
-//    public function findOneBySomeField($value): ?Slide
+//    public function findOneBySomeField($value): ?SlideShow
 //    {
 //        return $this->createQueryBuilder('s')
 //            ->andWhere('s.exampleField = :val')
